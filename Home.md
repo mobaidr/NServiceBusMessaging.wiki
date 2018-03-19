@@ -1,1 +1,1 @@
-**# NServiceBus messaging on Pivotal Cloud Foundry**
+# **NServiceBus messaging on Pivotal Cloud Foundry**
